@@ -1,0 +1,19 @@
+display_name: "无线AP设备招投标商机雷达"
+display_name_en: "Wireless AP Equipment Tender Radar"
+short_description: "发现无线 AP 设备采购商机，核验 Wi-Fi 协议标准、频段天线、AP 与 AC 数量、PoE 供电与质保验收条款"
+description: "查询以无线 AP 设备采购（无线接入点、无线控制器 AC、WLAN 系统、Wi-Fi 6／7 AP、面板与室外 AP、PoE 与信创无线设备及天线、授权与维保配套）为标的的招标、中标与意向变更公告。按类别、地区、时间、金额与主体筛选，输出清单与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分园区无线覆盖、控制器配套、工业专用信创、扩容升级与天线维保四类形态；公告仅写「无线网络」「WLAN」而未披露是 AP 设备采购还是有线路由交换、安全设备、布线施工、集成运维、无线套餐或软件平台的，标「设备标的待核验」；仅写「无线 AP」而未披露协议标准与速率、频段与天线、AP 与 AC 数量、PoE 供电、信创要求、质保验收的标「设备范围待核验」。协议标准、速率、频段、数量、AC 与许可、信创要求、质保验收、计价与资质以公告原文为准，不预设厂商型号，不评价优劣，不代为选型或投标。排除有线路由交换设备、防火墙等安全设备、光传输与光模块单采、综合布线与机房工程、网络集成与运维、SDN 与网管软件、运营商套餐流量、无线对讲广播、数据交换平台。"
+default_prompt: "使用 $wireless-ap-equipment-tender-opportunity-radar 查找无线 AP 设备采购商机，并依据公告核验 Wi-Fi 协议标准与速率、频段与天线、AP 与 AC 数量、PoE 供电、信创要求与质保验收条款。"
+examples_zh:
+  - "查全国近30天无线 AP 设备采购项目的招标公告，先看第1页。"
+  - "核验这份无线 AP 采购公告是否写明 Wi-Fi 协议标准与速率、频段与天线、AP 与 AC 数量、PoE 供电、信创要求、质保验收与资质要求。"
+  - "分析近6个月无线 AP 设备采购公告的地区分布，区分园区与校园无线覆盖、无线控制器与管理配套、工业专用与信创无线、扩容升级与天线维保配套，说明样本范围与限制。"
+examples_en:
+  - "Find wireless AP equipment procurement tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this wireless AP tender states Wi-Fi standards and rates, bands and antennas, AP and controller counts, PoE supply, localization requirements, warranty, acceptance and qualifications."
+  - "Analyze the regional distribution of wireless AP equipment procurement notices over the last six months, separating campus wireless coverage, controllers and management, industrial and domestic wireless, and expansion with antenna upkeep, and state the sample limits."
+interface:
+  display_name: "无线AP设备招投标商机雷达"
+  short_description: "发现无线 AP 设备采购商机，核验 Wi-Fi 协议标准、频段天线、AP 与 AC 数量、PoE 供电与质保验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $wireless-ap-equipment-tender-opportunity-radar 查找并核验无线 AP 设备采购商机。"
